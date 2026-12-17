@@ -1,4 +1,22 @@
-# Combined Yachting — Daily Work Tracker V1.0
+# Combined Yachting — Daily Work Tracker V1.1
+
+## V1.1: Executive EOD PDF design
+
+- New charcoal/red header, color-coded KPI cards and task completion progress bar.
+- Completed tasks in green, in-progress tasks in amber, pending tasks in gray.
+- Bold task titles and separate notes, plus a matching live preview.
+- Longer PDF reports automatically continue on new pages with section headers and page numbers. Previously saved EOD reports can be downloaded in the new design from History.
+- Existing local storage keys, report data format, Firebase configuration, Firestore rules, invoice PDF generator, and other functions are unchanged.
+
+### Update your existing GitHub Pages app
+
+1. Open the current app and use **Settings → Export JSON backup** before updating.
+2. Extract this ZIP and replace only the root `index.html` in your existing `ebedigital/My-Tracker-app` repository's `main` branch.
+3. Commit and wait for the existing GitHub Pages deployment to finish.
+4. Open the same app URL and refresh (Ctrl+F5 on Windows if needed). Do not clear browser data. The existing data should remain available on the same browser and origin; the backup is a precaution.
+5. Open EOD Reports or History and download a fresh PDF to see the redesigned output.
+
+No new Firebase configuration or rules deployment is required for this visual update. Existing downloaded PDFs will not change automatically.
 
 A standalone, local-first personal work tracker. No build process, account, or network connection is required for core functions. The application is a single self-contained `index.html` with JavaScript and CSS.
 
